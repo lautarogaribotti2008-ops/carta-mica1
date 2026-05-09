@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+    </div>
+
+    <div class="screen" id="screen2">
+        <h2>Una cartita para ti 💖</h2>
+        <img src="https://acortar.link/BgOep0" alt="Carta" class="main-img" onclick="nextScreen(3)">
+    </div>
+
+    <div class="screen" id="screen3">
+        <h2>¡Ábrelo! ✨</h2>
+        <img src="https://acortar.link/IieZ60" alt="Sobre" class="main-img" onclick="nextScreen(4)">
+    </div>
+
+    <div class="screen" id="screen4">
+        <h2>¿Qué dirá? 💭</h2>
+        <img src="https://acortar.link/ylGOP0" alt="Carta lista" class="main-img" onclick="nextScreen(5)">
+    </div>
+
+    <div class="screen" id="screen5">
+        <div class="card">
+            <h3>Para Mica 💌</h3>
+
+            <p>
+                Hola micaa feliz cumplee, llegó tu díaaa 💖
+                Espero que te encuentres muy bien y que hoy sea un día hermoso para vos.
+            </p>
+
+            <p>
+                Aunque no esté físicamente para saludarte, espero que te guste esta carta.
+                Gracias por dejarme conocerte y por aparecer en mi vida.
+                Sos una mujer muy fuerte y con un corazón enorme, y eso es algo que admiro muchísimo de vos.
+            </p>
+
+            <p>
+                Espero que hoy no sea un día más, sino un día lleno de amor, alegría y personas que te hagan sentir especial.
+                Perdón si a veces no demuestro mucho lo que siento, lo intento, pero espero que con esta cartita puedas entender lo importante que sos para mí.
+            </p>
+
+            <p>
+                Te valoro muchísimo, te admiro y también me encanta molestarte y hacerte enojar jajajaja 🤍
+                Espero de verdad que te haya gustado esta sorpresa.
+            </p>
+
+            <p>Con amor 💖</p>
+            <p>Lauti 💌</p>
+        </div>
+
+        <div style="text-align: center;">
+            <button class="return-btn" onclick="nextScreen(1)">🔙 Regresar</button>
+        </div>
+    </div>
+
+    <script>
+        function nextScreen(num) {
+            const current = document.querySelector(".screen.active");
+            if (current) current.classList.remove("active");
+            document.getElementById("screen" + num).classList.add("active");
+        }
+    </script>
+
+</body>
+
+</html>
